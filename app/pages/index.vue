@@ -4,34 +4,25 @@
       <div class="flex justify-between items-start">
         <SvgHackOrphtop :width="150" />
         <div class="pt-4">
-          <UiButton to="/submissions" icon="lucide:arrow-right"
-            >Show submissions</UiButton
-          >
+          <UiButton to="/submissions" icon="lucide:arrow-right">Show submissions</UiButton>
         </div>
       </div>
     </nav>
 
-    <section
-      class="flex min-h-screen justify-center items-center px-4 pt-24 pb-24"
-    >
-      <div
-        class="w-full max-w-150 flex flex-col items-center gap-2 text-center -translate-y-6"
-      >
+    <section class="flex min-h-screen justify-center items-center px-4 pt-24 pb-24">
+      <div class="w-full max-w-150 flex flex-col items-center gap-2 text-center -translate-y-6">
         <SvgLogoHc class="w-full max-w-90" />
         <p class="text-xl max-w-150">
-          <b>build projects and paint pixels on a shared canvas.</b> the final
-          result gets put up at hack club hq!
+          <b>build projects and paint pixels on a shared canvas.</b> the final result gets put up at
+          hack club hq!
         </p>
 
         <UiButton to="/submissions" icon="lucide:arrow-right" class="mt-6"
           >show submissions</UiButton
         >
+        <p class="opacity-50">October 8th - October 22nd. For anyone age 13 to 18!</p>
         <p class="opacity-50">
-          October 8th - October 22nd. For anyone age 13 to 18!
-        </p>
-        <p class="opacity-50">
-          <NuxtLink
-            :to="`https://hackclub.enterprise.slack.com/archives/${CANVAS_CHANNEL_ID}`"
+          <NuxtLink :to="`https://hackclub.enterprise.slack.com/archives/${CANVAS_CHANNEL_ID}`"
             >#canvas</NuxtLink
           >
           - by emma
@@ -49,17 +40,13 @@
       <div class="bg-black text-white pb-24 -mt-10 w-full">
         <div class="flex justify-center pt-35 sm:pt-30 lg:pt-15">
           <div class="w-300 max-w-full px-4 space-y-10">
-            <div
-              class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-4 items-center"
-            >
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-4 items-center">
               <div class="space-y-4">
-                <h1 class="font-bold text-3xl md:text-4xl">
-                  One Canvas, all of Hack Club.
-                </h1>
+                <h1 class="font-bold text-3xl md:text-4xl">One Canvas, all of Hack Club.</h1>
                 <p class="">
-                  Everyone gets one canvas.. to share. Get pixels by building
-                  projects, and put your mark on the canvas! Ship your projects
-                  and get the final result printed on a poster or postcard :o
+                  Everyone gets one canvas.. to share. Get pixels by building projects, and put your
+                  mark on the canvas! Ship your projects and get the final result printed on a
+                  poster or postcard :o
                 </p>
                 <UiButtonSmall class="border-3 border-white" to="/submissions">
                   show submissions
@@ -109,8 +96,8 @@
               <div class="bg-black p-4 space-y-3 md:max-w-100">
                 <SvgHackLogo :width="100" />
                 <p>
-                  <b>Hack Club</b> is the world's largest nonprofit movement of
-                  teenagers making cool projects.
+                  <b>Hack Club</b> is the world's largest nonprofit movement of teenagers making
+                  cool projects.
                 </p>
                 <!-- prettier-ignore -->
                 <div class="flex flex-col gap-1">
@@ -122,13 +109,10 @@
               </div>
               <div class="flex justify-end">
                 <div class="max-md:w-full">
-                  <div
-                    class="bg-black p-4 space-y-3 max-md:w-full md:max-w-100"
-                  >
+                  <div class="bg-black p-4 space-y-3 max-md:w-full md:max-w-100">
                     <p>
                       made with <3 by
-                      <NuxtLink to="https://prpl.wtf">emma</NuxtLink> for hack
-                      club!
+                      <NuxtLink to="https://prpl.wtf">emma</NuxtLink> for hack club!
                     </p>
                     <!-- prettier-ignore -->
                     <div class="flex flex-col gap-1">
@@ -153,10 +137,7 @@ definePageMeta({
 
 // Picked when the server renders the page and passed on to the browser, so a new one shows
 // on every load without the browser disagreeing with the server
-const pixelsNumber = useState(
-  "random-pixels",
-  () => Math.floor(Math.random() * 10) + 1,
-);
+const pixelsNumber = useState("random-pixels", () => Math.floor(Math.random() * 10) + 1);
 
 const faq = [
   {

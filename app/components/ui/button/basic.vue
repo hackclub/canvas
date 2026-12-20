@@ -5,17 +5,9 @@
     class="no-underline! cursor-pointer inline-flex items-center gap-1 rounded-full border-black bg-black px-3 py-1 text-sm font-bold text-white transition-opacity duration-150 hover:opacity-80"
     :class="[props.inline ? '' : 'border-3', contentClass]"
   >
-    <Icon
-      v-if="icon && iconPosition === 'left'"
-      :name="icon"
-      :size="iconSize"
-    />
+    <Icon v-if="icon && iconPosition === 'left'" :name="icon" :size="iconSize" />
     <slot>{{ label }}</slot>
-    <Icon
-      v-if="icon && iconPosition === 'right'"
-      :name="icon"
-      :size="iconSize"
-    />
+    <Icon v-if="icon && iconPosition === 'right'" :name="icon" :size="iconSize" />
   </component>
 </template>
 

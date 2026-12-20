@@ -6,9 +6,7 @@
           <SvgHackOrphtop :width="150" />
         </NuxtLink>
         <div class="pt-4">
-          <UiButton to="/" icon="lucide:arrow-left" icon-position="left"
-            >Back home</UiButton
-          >
+          <UiButton to="/" icon="lucide:arrow-left" icon-position="left">Back home</UiButton>
         </div>
       </div>
     </nav>
@@ -19,8 +17,7 @@
           <h1 class="font-bold text-3xl md:text-4xl">submissions</h1>
           <p class="opacity-70">
             Every project shipped and approved during Canvas,
-            {{ ships.length }} in total. Thanks to everyone who built something
-            :D
+            {{ ships.length }} in total. Thanks to everyone who built something :D
           </p>
         </div>
 

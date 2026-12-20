@@ -76,8 +76,7 @@ let hasDragged = false;
 const normalizePosition = () => {
   if (contentWidth === 0) return;
 
-  translateX.value =
-    ((translateX.value % contentWidth) - contentWidth) % contentWidth;
+  translateX.value = ((translateX.value % contentWidth) - contentWidth) % contentWidth;
 };
 
 const handleMouseEnter = () => {
@@ -284,19 +283,7 @@ onUnmounted(() => {
 }
 
 .fade {
-  mask: linear-gradient(
-    to right,
-    transparent 0%,
-    black 10%,
-    black 90%,
-    transparent 100%
-  );
-  -webkit-mask: linear-gradient(
-    to right,
-    transparent 0%,
-    black 10%,
-    black 90%,
-    transparent 100%
-  );
+  mask: linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%);
+  -webkit-mask: linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%);
 }
 </style>

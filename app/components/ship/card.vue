@@ -1,9 +1,7 @@
 <template>
   <article class="flex flex-col border-4 border-black bg-white">
     <img
-      :src="
-        ship.bannerKey ? `/images/${ship.bannerKey}` : '/img/placeholder-img.svg'
-      "
+      :src="ship.bannerKey ? `/images/${ship.bannerKey}` : '/img/placeholder-img.svg'"
       alt=""
       loading="lazy"
       class="h-44 w-full object-cover"

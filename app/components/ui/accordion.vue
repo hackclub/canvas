@@ -1,10 +1,6 @@
 <template>
   <div class="flex flex-col gap-px">
-    <div
-      v-for="(item, index) in props.items"
-      :key="index"
-      class="transition-colors"
-    >
+    <div v-for="(item, index) in props.items" :key="index" class="transition-colors">
       <button
         class="flex w-full cursor-pointer items-center justify-between p-4 outline-0 transition-colors"
         @click="toggleAccordion(index)"
@@ -29,10 +25,7 @@
           maxHeight: activeIndex === index ? contentHeights[index] + 'px' : '0',
         }"
       >
-        <div
-          :ref="(el) => setContentRef(el as Element | null, index)"
-          class="p-4 pt-0"
-        >
+        <div :ref="(el) => setContentRef(el as Element | null, index)" class="p-4 pt-0">
           <template v-if="activeIndex == index || oldIndex == index">
             <p v-if="item.text">
               {{ item.text }}

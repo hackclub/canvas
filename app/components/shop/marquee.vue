@@ -10,11 +10,7 @@
         class="shrink-0 w-64 mr-4 flex flex-col border-4 border-black bg-white hover:bg-black hover:text-white transition-colors"
       >
         <img
-          :src="
-            item.bannerKey
-              ? `/images/${item.bannerKey}`
-              : '/img/placeholder-img.svg'
-          "
+          :src="item.bannerKey ? `/images/${item.bannerKey}` : '/img/placeholder-img.svg'"
           alt=""
           draggable="false"
           class="h-32 w-full object-cover"

@@ -16,23 +16,13 @@
     <span
       :class="[
         'relative z-10 flex items-center gap-1 transition-colors duration-200 ease-in-out',
-        props.groupHover
-          ? 'group-hover/button:text-black'
-          : 'group-hover:text-black',
+        props.groupHover ? 'group-hover/button:text-black' : 'group-hover:text-black',
         contentClass,
       ]"
     >
-      <Icon
-        v-if="icon && iconPosition === 'left'"
-        :name="icon"
-        :size="iconSize"
-      />
+      <Icon v-if="icon && iconPosition === 'left'" :name="icon" :size="iconSize" />
       <slot>{{ label }}</slot>
-      <Icon
-        v-if="icon && iconPosition === 'right'"
-        :name="icon"
-        :size="iconSize"
-      />
+      <Icon v-if="icon && iconPosition === 'right'" :name="icon" :size="iconSize" />
     </span>
   </component>
 </template>

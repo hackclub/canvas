@@ -1,18 +1,13 @@
 import tailwindcss from "@tailwindcss/vite";
 
 // https://nuxt.com/docs/api/configuration/nuxt-config
-// A static site with no backend: `pnpm generate` prerenders every page into .output/public.
+// A static site with no backend: `bun run generate` prerenders every page into .output/public.
 // The ships and shop items are snapshots in app/data, their images are in public/images.
 export default defineNuxtConfig({
-  compatibilityDate: '2025-07-15',
+  compatibilityDate: "2025-07-15",
   devtools: { enabled: true },
 
-  modules: [
-    '@nuxt/fonts',
-    '@nuxt/icon',
-    '@nuxt/image',
-    '@nuxt/hints',
-  ],
+  modules: ["@nuxt/fonts", "@nuxt/icon", "@nuxt/image", "@nuxt/hints"],
 
   // No server to fetch icons from, so the ones the pages use are bundled in
   icon: {
@@ -21,15 +16,13 @@ export default defineNuxtConfig({
 
   nitro: {
     prerender: {
-      routes: ['/', '/submissions'],
+      routes: ["/", "/submissions"],
       crawlLinks: true,
     },
   },
 
-  css: ['~/assets/css/main.css'],
+  css: ["~/assets/css/main.css"],
   vite: {
-    plugins: [
-      tailwindcss(),
-    ],
+    plugins: [tailwindcss()],
   },
-})
+});

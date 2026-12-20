@@ -9,7 +9,7 @@ every approved submission.
 - `public/img/canvas.png` — the final canvas
 
 ```bash
-pnpm install
-pnpm dev       # local dev server
-pnpm generate  # static site in .output/public, deployable to any static host
+bun install
+bun dev       # local dev server
+bun generate  # static site in .output/public, deployable to any static host
 ```
